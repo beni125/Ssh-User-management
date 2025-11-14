@@ -380,7 +380,7 @@ crontab -l | grep -v '/p/log/clear.sh'  | crontab  -
 */5 * * * * bash /var/www/html/p/log/clear.sh >/dev/null 2>&1" ) | crontab - &
 wait
 sudo timedatectl set-timezone Asia/Tehran
-chmod 0646 /var/log/auth.log
+chmod 640 /var/log/auth.log
 
 sudo wget -4 -O /root/updateshahan.sh https://github.com/HamedAp/Ssh-User-management/raw/main/install.sh
 
